@@ -1,0 +1,12 @@
+C:\Users\joshu\OneDrive\Documents\ProgramacionEstructurada\Innovatec\Innovatec\bin\Debug\Innovatec.exe.config
+C:\Users\joshu\OneDrive\Documents\ProgramacionEstructurada\Innovatec\Innovatec\bin\Debug\Innovatec.exe
+C:\Users\joshu\OneDrive\Documents\ProgramacionEstructurada\Innovatec\Innovatec\bin\Debug\Innovatec.pdb
+C:\Users\joshu\OneDrive\Documents\ProgramacionEstructurada\Innovatec\Innovatec\obj\Debug\Innovatec.csproj.AssemblyReference.cache
+C:\Users\joshu\OneDrive\Documents\ProgramacionEstructurada\Innovatec\Innovatec\obj\Debug\Innovatec.Form1.resources
+C:\Users\joshu\OneDrive\Documents\ProgramacionEstructurada\Innovatec\Innovatec\obj\Debug\Innovatec.Properties.Resources.resources
+C:\Users\joshu\OneDrive\Documents\ProgramacionEstructurada\Innovatec\Innovatec\obj\Debug\Innovatec.csproj.GenerateResource.cache
+C:\Users\joshu\OneDrive\Documents\ProgramacionEstructurada\Innovatec\Innovatec\obj\Debug\Innovatec.csproj.CoreCompileInputs.cache
+C:\Users\joshu\OneDrive\Documents\ProgramacionEstructurada\Innovatec\Innovatec\obj\Debug\Innovatec.exe
+C:\Users\joshu\OneDrive\Documents\ProgramacionEstructurada\Innovatec\Innovatec\obj\Debug\Innovatec.pdb
+C:\Users\joshu\OneDrive\Documents\ProgramacionEstructurada\Innovatec\Innovatec\obj\Debug\Innovatec.exe.config
+C:\Users\joshu\OneDrive\Documents\ProgramacionEstructurada\Innovatec\Innovatec\obj\Debug\Innovatec.Formulario.FrmGrafos.resources

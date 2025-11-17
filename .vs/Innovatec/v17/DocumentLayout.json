@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joshu\\OneDrive\\Documents\\ProgramacionEstructurada\\Innovatec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B667DF2-98A6-49B9-A1FC-96BEE1B8A43E}|Innovatec\\Innovatec.csproj|C:\\Users\\joshu\\OneDrive\\Documents\\ProgramacionEstructurada\\Innovatec\\innovatec\\formulario\\frmgrafos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B667DF2-98A6-49B9-A1FC-96BEE1B8A43E}|Innovatec\\Innovatec.csproj|solutionrelative:innovatec\\formulario\\frmgrafos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B667DF2-98A6-49B9-A1FC-96BEE1B8A43E}|Innovatec\\Innovatec.csproj|c:\\users\\joshu\\onedrive\\documents\\programacionestructurada\\innovatec\\innovatec\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5B667DF2-98A6-49B9-A1FC-96BEE1B8A43E}|Innovatec\\Innovatec.csproj|solutionrelative:innovatec\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B667DF2-98A6-49B9-A1FC-96BEE1B8A43E}|Innovatec\\Innovatec.csproj|C:\\Users\\joshu\\OneDrive\\Documents\\ProgramacionEstructurada\\Innovatec\\innovatec\\formulario\\frmgrafos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5B667DF2-98A6-49B9-A1FC-96BEE1B8A43E}|Innovatec\\Innovatec.csproj|solutionrelative:innovatec\\formulario\\frmgrafos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Innovatec||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\joshu\\OneDrive\\Documents\\ProgramacionEstructurada\\Innovatec\\Innovatec\\Form1.cs",
+              "RelativeDocumentMoniker": "Innovatec\\Form1.cs",
+              "ToolTip": "C:\\Users\\joshu\\OneDrive\\Documents\\ProgramacionEstructurada\\Innovatec\\Innovatec\\Form1.cs [Design]",
+              "RelativeToolTip": "Innovatec\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:52:35.938Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmGrafos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\joshu\\OneDrive\\Documents\\ProgramacionEstructurada\\Innovatec\\Innovatec\\Formulario\\FrmGrafos.cs",
+              "RelativeDocumentMoniker": "Innovatec\\Formulario\\FrmGrafos.cs",
+              "ToolTip": "C:\\Users\\joshu\\OneDrive\\Documents\\ProgramacionEstructurada\\Innovatec\\Innovatec\\Formulario\\FrmGrafos.cs [Design]",
+              "RelativeToolTip": "Innovatec\\Formulario\\FrmGrafos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:15:33.26Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Innovatec",
+              "DocumentMoniker": "C:\\Users\\joshu\\OneDrive\\Documents\\ProgramacionEstructurada\\Innovatec\\Innovatec\\Innovatec.csproj",
+              "RelativeDocumentMoniker": "Innovatec\\Innovatec.csproj",
+              "ToolTip": "C:\\Users\\joshu\\OneDrive\\Documents\\ProgramacionEstructurada\\Innovatec\\Innovatec\\Innovatec.csproj",
+              "RelativeToolTip": "Innovatec\\Innovatec.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-16T14:23:25.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmGrafos.cs",
+              "DocumentMoniker": "C:\\Users\\joshu\\OneDrive\\Documents\\ProgramacionEstructurada\\Innovatec\\Innovatec\\Formulario\\FrmGrafos.cs",
+              "RelativeDocumentMoniker": "Innovatec\\Formulario\\FrmGrafos.cs",
+              "ToolTip": "C:\\Users\\joshu\\OneDrive\\Documents\\ProgramacionEstructurada\\Innovatec\\Innovatec\\Formulario\\FrmGrafos.cs",
+              "RelativeToolTip": "Innovatec\\Formulario\\FrmGrafos.cs",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAgwM0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:44:43.958Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
